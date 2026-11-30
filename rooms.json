@@ -1,7 +1,7 @@
 {
  "source": "commons",
  "subreddit": null,
- "generated": "2026-11-23T14:53:33Z",
+ "generated": "2026-11-30T15:41:16Z",
  "note": "photographs stay on their own servers. the page hotlinks them and credits every one.",
  "count": 250,
  "rooms": [
@@ -516,6 +516,16 @@
    "l": "Public domain"
   },
   {
+   "i": "147513",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Fra_Angelico_044.jpg/1920px-Fra_Angelico_044.jpg",
+   "t": "Fra Angelico 044",
+   "a": "{{creator:|Permission= [1] }}",
+   "p": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_044.jpg",
+   "d": "circa 1437",
+   "s": "Wikimedia Commons",
+   "l": "Public domain"
+  },
+  {
    "i": "147517",
    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Fra_Angelico_048.jpg/1920px-Fra_Angelico_048.jpg",
    "t": "Fra Angelico 048",
@@ -592,16 +602,6 @@
    "a": "Internet Archive Book Images",
    "p": "https://commons.wikimedia.org/wiki/File:Florence_in_poetry,_history_and_art_(1913)_(14576752430).jpg",
    "d": "1913",
-   "s": "Wikimedia Commons",
-   "l": "No restrictions"
-  },
-  {
-   "i": "44112335",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/In_and_out_of_Florence%3B_a_new_introduction_to_a_well-known_city_%281910%29_%2814595909439%29.jpg/1920px-In_and_out_of_Florence%3B_a_new_introduction_to_a_well-known_city_%281910%29_%2814595909439%29.jpg",
-   "t": "In and out of Florence; a new introduction to a well-known city (1910) (14595909439)",
-   "a": "Internet Archive Book Images",
-   "p": "https://commons.wikimedia.org/wiki/File:In_and_out_of_Florence;_a_new_introduction_to_a_well-known_city_(1910)_(14595909439).jpg",
-   "d": "1910",
    "s": "Wikimedia Commons",
    "l": "No restrictions"
   },
@@ -696,11 +696,11 @@
    "l": "CC0"
   },
   {
-   "i": "77954810",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Basement_Corridor%2C_Biltmore_House%2C_Biltmore_Estate%2C_Asheville%2C_NC_%2845812482925%29.jpg/1920px-Basement_Corridor%2C_Biltmore_House%2C_Biltmore_Estate%2C_Asheville%2C_NC_%2845812482925%29.jpg",
-   "t": "Basement Corridor, Biltmore House, Biltmore Estate, Asheville, NC (45812482925)",
+   "i": "77954811",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Basement_Corridor%2C_Biltmore_House%2C_Biltmore_Estate%2C_Asheville%2C_NC_%2846728007231%29.jpg/1920px-Basement_Corridor%2C_Biltmore_House%2C_Biltmore_Estate%2C_Asheville%2C_NC_%2846728007231%29.jpg",
+   "t": "Basement Corridor, Biltmore House, Biltmore Estate, Asheville, NC (46728007231)",
    "a": "Warren LeMay from Cincinnati, OH, United States",
-   "p": "https://commons.wikimedia.org/wiki/File:Basement_Corridor,_Biltmore_House,_Biltmore_Estate,_Asheville,_NC_(45812482925).jpg",
+   "p": "https://commons.wikimedia.org/wiki/File:Basement_Corridor,_Biltmore_House,_Biltmore_Estate,_Asheville,_NC_(46728007231).jpg",
    "d": "2019-01-11",
    "s": "Wikimedia Commons",
    "l": "CC0"
@@ -1176,16 +1176,6 @@
    "l": "CC BY-SA 4.0"
   },
   {
-   "i": "37905164",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Fu_Shin_Shopping_Centre_%28interior%29.JPG/1920px-Fu_Shin_Shopping_Centre_%28interior%29.JPG",
-   "t": "Fu Shin Shopping Centre (interior)",
-   "a": "Exploringlife",
-   "p": "https://commons.wikimedia.org/wiki/File:Fu_Shin_Shopping_Centre_(interior).JPG",
-   "d": "2014-12-21",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 4.0"
-  },
-  {
    "i": "58503836",
    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Forum_%28shopping_centre%29_interior_C_IMG_4763.jpg/1920px-Forum_%28shopping_centre%29_interior_C_IMG_4763.jpg",
    "t": "Forum (shopping centre) interior C IMG 4763",
@@ -1201,6 +1191,16 @@
    "t": "Forum (shopping centre) interior C IMG 4768",
    "a": "Anneli Salo",
    "p": "https://commons.wikimedia.org/wiki/File:Forum_(shopping_centre)_interior_C_IMG_4768.jpg",
+   "d": "2017-02-16",
+   "s": "Wikimedia Commons",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "i": "58503838",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Forum_%28shopping_centre%29_interior_C_IMG_4767.jpg/1920px-Forum_%28shopping_centre%29_interior_C_IMG_4767.jpg",
+   "t": "Forum (shopping centre) interior C IMG 4767",
+   "a": "Anneli Salo",
+   "p": "https://commons.wikimedia.org/wiki/File:Forum_(shopping_centre)_interior_C_IMG_4767.jpg",
    "d": "2017-02-16",
    "s": "Wikimedia Commons",
    "l": "CC BY-SA 4.0"
@@ -1231,16 +1231,6 @@
    "t": "Bleach (\"Klorin\") and other cleaning products aisle in Coop Extra supermarket, Bergen Stormarked Shopping Mall, Norway 2017-10-25 b",
    "a": "Wolfmann",
    "p": "https://commons.wikimedia.org/wiki/File:Bleach_(%22Klorin%22)_and_other_cleaning_products_aisle_in_Coop_Extra_supermarket,_Bergen_Stormarked_Shopping_Mall,_Norway_2017-10-25_b.jpg",
-   "d": "2017-10-25",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 4.0"
-  },
-  {
-   "i": "63728325",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Ammonia_%28%22Salmiakk%22%29%2C_bleach_%28%22Klorin%22%29_and_other_cleaning_products_aisle_in_Coop_Extra_supermarket%2C_Bergen_Stormarked_Shopping_Mall%2C_Norway_2017-10-25_a.jpg/1920px-Ammonia_%28%22Salmiakk%22%29%2C_bleach_%28%22Klorin%22%29_and_other_cleaning_products_aisle_in_Coop_Extra_supermarket%2C_Bergen_Stormarked_Shopping_Mall%2C_Norway_2017-10-25_a.jpg",
-   "t": "Ammonia (\"Salmiakk\"), bleach (\"Klorin\") and other cleaning products aisle in Coop Extra supermarket, Bergen Stormarked Shopping Mall, Norway 2017-10-25 a",
-   "a": "Wolfmann",
-   "p": "https://commons.wikimedia.org/wiki/File:Ammonia_(%22Salmiakk%22),_bleach_(%22Klorin%22)_and_other_cleaning_products_aisle_in_Coop_Extra_supermarket,_Bergen_Stormarked_Shopping_Mall,_Norway_2017-10-25_a.jpg",
    "d": "2017-10-25",
    "s": "Wikimedia Commons",
    "l": "CC BY-SA 4.0"
@@ -1304,6 +1294,16 @@
    "d": "2017-10-16",
    "s": "Wikimedia Commons",
    "l": "CC BY-SA 4.0"
+  },
+  {
+   "i": "68067534",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Aisle_view_in_a_Piggly_Wiggly_Supermarket._1917-1918_LCCN2017646579.jpg",
+   "t": "Aisle view in a Piggly Wiggly Supermarket. 1917-1918 LCCN2017646579",
+   "a": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "p": "https://commons.wikimedia.org/wiki/File:Aisle_view_in_a_Piggly_Wiggly_Supermarket._1917-1918_LCCN2017646579.jpg",
+   "d": "1918",
+   "s": "Wikimedia Commons",
+   "l": "Public domain"
   },
   {
    "i": "41960633",
@@ -1606,106 +1606,6 @@
    "l": "CC BY-SA 4.0"
   },
   {
-   "i": "19202379",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Underpass%2C_Huyton_railway_station_%281%29.jpg/1920px-Underpass%2C_Huyton_railway_station_%281%29.jpg",
-   "t": "Underpass, Huyton railway station (1)",
-   "a": "Rept0n1x",
-   "p": "https://commons.wikimedia.org/wiki/File:Underpass,_Huyton_railway_station_(1).jpg",
-   "d": "2012-04-06",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 3.0"
-  },
-  {
-   "i": "29994664",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Central_railway_station_underpass%2C_Brisbane.jpg/1920px-Central_railway_station_underpass%2C_Brisbane.jpg",
-   "t": "Central railway station underpass, Brisbane",
-   "a": "Kgbo",
-   "p": "https://commons.wikimedia.org/wiki/File:Central_railway_station_underpass,_Brisbane.jpg",
-   "d": "2013-11-25",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 3.0"
-  },
-  {
-   "i": "30475422",
-   "u": "https://upload.wikimedia.org/wikipedia/commons/8/87/Underpass%2C_Neston_railway_station_%28geograph_3800433%29.jpg",
-   "t": "Underpass, Neston railway station (geograph 3800433)",
-   "a": "El Pollock",
-   "p": "https://commons.wikimedia.org/wiki/File:Underpass,_Neston_railway_station_(geograph_3800433).jpg",
-   "d": "2014-01-02",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 2.0"
-  },
-  {
-   "i": "30475445",
-   "u": "https://upload.wikimedia.org/wikipedia/commons/6/66/Decorated_underpass%2C_Neston_railway_station_%28geograph_3800406%29.jpg",
-   "t": "Decorated underpass, Neston railway station (geograph 3800406)",
-   "a": "El Pollock",
-   "p": "https://commons.wikimedia.org/wiki/File:Decorated_underpass,_Neston_railway_station_(geograph_3800406).jpg",
-   "d": "2014-01-02",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 2.0"
-  },
-  {
-   "i": "44679625",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Rekola_railway_station_underpass_C.JPG/1920px-Rekola_railway_station_underpass_C.JPG",
-   "t": "Rekola railway station underpass C",
-   "a": "Anneli Salo",
-   "p": "https://commons.wikimedia.org/wiki/File:Rekola_railway_station_underpass_C.JPG",
-   "d": "2015-06-30",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 4.0"
-  },
-  {
-   "i": "52306220",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/NN_Kustovaya_railway_station_underpass_08-2016.jpg/1920px-NN_Kustovaya_railway_station_underpass_08-2016.jpg",
-   "t": "NN Kustovaya railway station underpass 08-2016",
-   "a": "A.Savin",
-   "p": "https://commons.wikimedia.org/wiki/File:NN_Kustovaya_railway_station_underpass_08-2016.jpg",
-   "d": "2016-08-06",
-   "s": "Wikimedia Commons",
-   "l": "FAL"
-  },
-  {
-   "i": "61503340",
-   "u": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Railway_station%2C_underpass%2C_2017_Dorog.jpg",
-   "t": "Railway station, underpass, 2017 Dorog",
-   "a": "Globetrotter19",
-   "p": "https://commons.wikimedia.org/wiki/File:Railway_station,_underpass,_2017_Dorog.jpg",
-   "d": "2017",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 3.0"
-  },
-  {
-   "i": "73640303",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Railway_station_underpass_stairs%2C_2018_Balatonbogl%C3%A1r.jpg/1920px-Railway_station_underpass_stairs%2C_2018_Balatonbogl%C3%A1r.jpg",
-   "t": "Railway station underpass stairs, 2018 Balatonboglár",
-   "a": "Globetrotter19",
-   "p": "https://commons.wikimedia.org/wiki/File:Railway_station_underpass_stairs,_2018_Balatonbogl%C3%A1r.jpg",
-   "d": "2018-09",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 3.0"
-  },
-  {
-   "i": "77131362",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Indooroopilly_railway_station_underpass%2C_Brisbane%2C_Australia_01.jpg/1920px-Indooroopilly_railway_station_underpass%2C_Brisbane%2C_Australia_01.jpg",
-   "t": "Indooroopilly railway station underpass, Brisbane, Australia 01",
-   "a": "Kgbo",
-   "p": "https://commons.wikimedia.org/wiki/File:Indooroopilly_railway_station_underpass,_Brisbane,_Australia_01.jpg",
-   "d": "2019-03-06",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 4.0"
-  },
-  {
-   "i": "77131363",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Indooroopilly_railway_station_underpass%2C_Brisbane%2C_Australia_02.jpg/1920px-Indooroopilly_railway_station_underpass%2C_Brisbane%2C_Australia_02.jpg",
-   "t": "Indooroopilly railway station underpass, Brisbane, Australia 02",
-   "a": "Kgbo",
-   "p": "https://commons.wikimedia.org/wiki/File:Indooroopilly_railway_station_underpass,_Brisbane,_Australia_02.jpg",
-   "d": "2019-03-06",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 4.0"
-  },
-  {
    "i": "14486425",
    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Poole_%2C_Canford_Heath_Pedestrian_Underpass_-_geograph.org.uk_-_1750212.jpg/1920px-Poole_%2C_Canford_Heath_Pedestrian_Underpass_-_geograph.org.uk_-_1750212.jpg",
    "t": "Poole , Canford Heath Pedestrian Underpass - geograph.org.uk - 1750212",
@@ -1896,11 +1796,11 @@
    "l": "CC BY-SA 4.0"
   },
   {
-   "i": "128185302",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Guia_Hill_Pedestrian_Tunnel_28-01-2023%287%29.jpg/1920px-Guia_Hill_Pedestrian_Tunnel_28-01-2023%287%29.jpg",
-   "t": "Guia Hill Pedestrian Tunnel 28-01-2023(7)",
+   "i": "128185301",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Guia_Hill_Pedestrian_Tunnel_28-01-2023%286%29.jpg/1920px-Guia_Hill_Pedestrian_Tunnel_28-01-2023%286%29.jpg",
+   "t": "Guia Hill Pedestrian Tunnel 28-01-2023(6)",
    "a": "LN9267",
-   "p": "https://commons.wikimedia.org/wiki/File:Guia_Hill_Pedestrian_Tunnel_28-01-2023(7).jpg",
+   "p": "https://commons.wikimedia.org/wiki/File:Guia_Hill_Pedestrian_Tunnel_28-01-2023(6).jpg",
    "d": "2023-01-28",
    "s": "Wikimedia Commons",
    "l": "CC BY-SA 4.0"
@@ -2246,16 +2146,6 @@
    "l": "CC BY-SA 3.0"
   },
   {
-   "i": "34998435",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Waiting_room%2C_Horstead_Keynes_%289129481147%29.jpg/1920px-Waiting_room%2C_Horstead_Keynes_%289129481147%29.jpg",
-   "t": "Waiting room, Horstead Keynes (9129481147)",
-   "a": "James Petts from London, England",
-   "p": "https://commons.wikimedia.org/wiki/File:Waiting_room,_Horstead_Keynes_(9129481147).jpg",
-   "d": "2013-06-22",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 2.0"
-  },
-  {
    "i": "35000130",
    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Waiting_room_interior_%287819896290%29.jpg/1920px-Waiting_room_interior_%287819896290%29.jpg",
    "t": "Waiting room interior (7819896290)",
@@ -2272,16 +2162,6 @@
    "a": "Dewan.minhaz",
    "p": "https://commons.wikimedia.org/wiki/File:Waiting_room_at_Osmani_International_Airport,_Sylhet_May_2015_01.jpg",
    "d": "2015-05-09",
-   "s": "Wikimedia Commons",
-   "l": "CC BY-SA 4.0"
-  },
-  {
-   "i": "47475319",
-   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/201510_Waiting_Room_9_of_SHA.jpg/1920px-201510_Waiting_Room_9_of_SHA.jpg",
-   "t": "201510 Waiting Room 9 of SHA",
-   "a": "MNXANL",
-   "p": "https://commons.wikimedia.org/wiki/File:201510_Waiting_Room_9_of_SHA.jpg",
-   "d": "2015-10-11",
    "s": "Wikimedia Commons",
    "l": "CC BY-SA 4.0"
   },
@@ -2304,6 +2184,26 @@
    "d": "Taken on 1",
    "s": "Wikimedia Commons",
    "l": "CC BY-SA 3.0"
+  },
+  {
+   "i": "55457974",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Waiting_room_in_Module_D_of_Terminal_1_at_Munich_Airport.jpg/1920px-Waiting_room_in_Module_D_of_Terminal_1_at_Munich_Airport.jpg",
+   "t": "Waiting room in Module D of Terminal 1 at Munich Airport",
+   "a": "JIP",
+   "p": "https://commons.wikimedia.org/wiki/File:Waiting_room_in_Module_D_of_Terminal_1_at_Munich_Airport.jpg",
+   "d": "2015-05-25",
+   "s": "Wikimedia Commons",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "i": "75173900",
+   "u": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Utica_Union_Station_%E2%80%93_Interior_Waiting_Room_%E2%80%93_Architectural_Detail.jpg",
+   "t": "Utica Union Station – Interior Waiting Room – Architectural Detail",
+   "a": "Benjamin Turon",
+   "p": "https://commons.wikimedia.org/wiki/File:Utica_Union_Station_%E2%80%93_Interior_Waiting_Room_%E2%80%93_Architectural_Detail.jpg",
+   "d": "2017-08-11",
+   "s": "Wikimedia Commons",
+   "l": "CC BY-SA 4.0"
   },
   {
    "i": "16543431",
@@ -2504,6 +2404,106 @@
    "d": "2013-06-26",
    "s": "Wikimedia Commons",
    "l": "CC BY-SA 2.0"
+  },
+  {
+   "i": "11965830",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Split_level_dorm.JPG/1920px-Split_level_dorm.JPG",
+   "t": "Split level dorm",
+   "a": "Metallurgist",
+   "p": "https://commons.wikimedia.org/wiki/File:Split_level_dorm.JPG",
+   "d": "2010-11-04",
+   "s": "Wikimedia Commons",
+   "l": "Public domain"
+  },
+  {
+   "i": "16126359",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Marches_Lamarck_Caulaincourt.jpg/1920px-Marches_Lamarck_Caulaincourt.jpg",
+   "t": "Marches Lamarck Caulaincourt",
+   "a": "Gonioul",
+   "p": "https://commons.wikimedia.org/wiki/File:Marches_Lamarck_Caulaincourt.jpg",
+   "d": "2011-08-16",
+   "s": "Wikimedia Commons",
+   "l": "CC BY-SA 3.0"
+  },
+  {
+   "i": "73615995",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Spiral_Staircase_%28227905273%29.jpeg/1920px-Spiral_Staircase_%28227905273%29.jpeg",
+   "t": "Spiral Staircase (227905273)",
+   "a": "Martin Kopta",
+   "p": "https://commons.wikimedia.org/wiki/File:Spiral_Staircase_(227905273).jpeg",
+   "d": "22 July 20",
+   "s": "Wikimedia Commons",
+   "l": "CC BY 3.0"
+  },
+  {
+   "i": "73864452",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Interior_of_the_National_Gallery_Singapore.jpg/1920px-Interior_of_the_National_Gallery_Singapore.jpg",
+   "t": "Interior of the National Gallery Singapore",
+   "a": "Basile Morin",
+   "p": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Gallery_Singapore.jpg",
+   "d": "2018-06-08",
+   "s": "Wikimedia Commons",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "i": "74170679",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hotel_Icara%C3%AD_Itaparica_Bahia_Second_Floor_2018-0005.jpg/1920px-Hotel_Icara%C3%AD_Itaparica_Bahia_Second_Floor_2018-0005.jpg",
+   "t": "Hotel Icaraí Itaparica Bahia Second Floor 2018-0005",
+   "a": "Paul R. Burley",
+   "p": "https://commons.wikimedia.org/wiki/File:Hotel_Icara%C3%AD_Itaparica_Bahia_Second_Floor_2018-0005.jpg",
+   "d": "2018-10-05",
+   "s": "Wikimedia Commons",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "i": "74170681",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hotel_Icara%C3%AD_Itaparica_Bahia_Second_Floor_2018-0006.jpg/1920px-Hotel_Icara%C3%AD_Itaparica_Bahia_Second_Floor_2018-0006.jpg",
+   "t": "Hotel Icaraí Itaparica Bahia Second Floor 2018-0006",
+   "a": "Paul R. Burley",
+   "p": "https://commons.wikimedia.org/wiki/File:Hotel_Icara%C3%AD_Itaparica_Bahia_Second_Floor_2018-0006.jpg",
+   "d": "2018-10-05",
+   "s": "Wikimedia Commons",
+   "l": "CC BY-SA 4.0"
+  },
+  {
+   "i": "84372496",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Spiral_Staircase%2C_Keck_Center_%28U.S._National_Academies%29.jpg/1920px-Spiral_Staircase%2C_Keck_Center_%28U.S._National_Academies%29.jpg",
+   "t": "Spiral Staircase, Keck Center (U.S. National Academies)",
+   "a": "Jorge Mendoza",
+   "p": "https://commons.wikimedia.org/wiki/File:Spiral_Staircase,_Keck_Center_(U.S._National_Academies).jpg",
+   "d": "2016-06-10",
+   "s": "Wikimedia Commons",
+   "l": "CC0"
+  },
+  {
+   "i": "84372497",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Spiral_Staircase%2C_Keck_Center_%28U.S._National_Academies%29_%28Landscape_View%29.jpg/1920px-Spiral_Staircase%2C_Keck_Center_%28U.S._National_Academies%29_%28Landscape_View%29.jpg",
+   "t": "Spiral Staircase, Keck Center (U.S. National Academies) (Landscape View)",
+   "a": "Jorge Mendoza",
+   "p": "https://commons.wikimedia.org/wiki/File:Spiral_Staircase,_Keck_Center_(U.S._National_Academies)_(Landscape_View).jpg",
+   "d": "2016-06-10",
+   "s": "Wikimedia Commons",
+   "l": "CC0"
+  },
+  {
+   "i": "84372502",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Spiral_Staircase%2C_Keck_Center_%28U.S._National_Academies%29_%28Portrait_View%29.jpg/1920px-Spiral_Staircase%2C_Keck_Center_%28U.S._National_Academies%29_%28Portrait_View%29.jpg",
+   "t": "Spiral Staircase, Keck Center (U.S. National Academies) (Portrait View)",
+   "a": "Jorge Mendoza",
+   "p": "https://commons.wikimedia.org/wiki/File:Spiral_Staircase,_Keck_Center_(U.S._National_Academies)_(Portrait_View).jpg",
+   "d": "2016-06-10",
+   "s": "Wikimedia Commons",
+   "l": "CC0"
+  },
+  {
+   "i": "123693633",
+   "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Amsterdam_photo_2018%2C_free_download%3B_interior_of_concert_hall_Muziekgebouw_ground_floor%2C_with_staircase_and_bar._Fons_Heijnsbroek%2C_photography_of_The_Netherlands_in_high_resolution%3B_free_image_CC0.tif/lossy-page1-1920px-thumbnail.tif.jpg",
+   "t": "Amsterdam photo 2018, free download; interior of concert hall Muziekgebouw ground floor, with staircase and bar. Fons Heijnsbroek, photography of The Netherlands in high resolution",
+   "a": "Fons Heijnsbroek",
+   "p": "https://commons.wikimedia.org/wiki/File:Amsterdam_photo_2018,_free_download;_interior_of_concert_hall_Muziekgebouw_ground_floor,_with_staircase_and_bar._Fons_Heijnsbroek,_photography_of_The_Netherlands_in_high_resolution;_free_image_CC0.tif",
+   "d": "2018-11-14",
+   "s": "Wikimedia Commons",
+   "l": "CC0"
   }
  ]
 }
